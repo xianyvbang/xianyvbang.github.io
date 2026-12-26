@@ -1,0 +1,30 @@
+title: xianyvbang 的博客
+description: 记录学习、技术与生活
+author: xianyvbang
+url: "https://xianyvbang.github.io"
+baseurl: ""
+
+theme: minima
+
+header_pages:
+  - about.md
+
+minima:
+  date_format: "%Y-%m-%d"
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/
+  - .github/
