@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "博客开张：使用 Jekyll 搭建 GitHub Pages"
+title: "博客开张：使用 Jekyll + Chirpy 搭建 GitHub Pages"
 date: 2026-12-26 10:00:00 +0800
 categories: [随笔]
-tags: [Jekyll, GitHub Pages]
+tags: [Jekyll, GitHub Pages, Chirpy]
 ---
 
 欢迎来到我的博客！这是第一篇文章。
 
-本站基于 **Jekyll** 搭建，托管在 GitHub Pages 上，使用 minima 主题。
+本站基于 **Jekyll** 搭建，使用 [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) 主题，托管在 GitHub Pages 上，通过 GitHub Actions 自动构建发布。
 
 ## 如何写新文章
 
@@ -22,7 +22,6 @@ _posts/2026-12-27-my-second-post.md
 
 ```yaml
 ---
-layout: post
 title: "文章标题"
 date: 2026-12-27 10:00:00 +0800
 categories: [分类]
@@ -30,4 +29,4 @@ tags: [标签]
 ---
 ```
 
-正文用 Markdown 书写即可，提交并推送到 `main` 分支后，GitHub Pages 会自动重新构建并发布。
+正文用 Markdown 书写即可，提交并推送到 `main` 分支后，GitHub Actions 会自动重新构建并发布。
